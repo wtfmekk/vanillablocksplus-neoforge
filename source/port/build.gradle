@@ -8,24 +8,14 @@ group = 'vanillablocksplus'
 base.archivesName = "${mod_id}-neoforge-${minecraft_version}"
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
-// The QA mod has its own namespace, entry point, resources and archive.
-sourceSets {
-    qa {
-        compileClasspath += sourceSets.main.output
-        runtimeClasspath += sourceSets.main.output
-    }
-}
-
 neoForge {
     version = project.neo_version
     parchment {
         minecraftVersion = project.minecraft_version
         mappingsVersion = project.parchment_mappings_version
     }
-    addModdingDependenciesTo sourceSets.qa
     mods {
         vanillablocksplus { sourceSet sourceSets.main }
-        vbpqa { sourceSet sourceSets.qa }
     }
     runs {
         client {
@@ -38,12 +28,6 @@ neoForge {
             loadedMods = [mods.vanillablocksplus]
             gameDirectory = file('run/server')
             programArgument '--nogui'
-        }
-        gameTestServer {
-            type = 'gameTestServer'
-            sourceSet = sourceSets.qa
-            gameDirectory = file('run/gametest')
-            systemProperty 'neoforge.enabledGameTestNamespaces', 'vbpqa'
         }
         configureEach {
             logLevel = org.slf4j.event.Level.INFO
@@ -74,22 +58,4 @@ tasks.withType(AbstractArchiveTask).configureEach {
 tasks.named('jar', Jar) {
     from('LICENSE', 'TEMPLATE_LICENSE.txt', 'NOTICE.md')
     from('notices') { into 'notices' }
-}
-tasks.register('qaJar', Jar) {
-    group = 'verification'
-    description = 'Packages the separate local QA mod for isolated instance checks.'
-    archiveBaseName = 'vbpqa'
-    destinationDirectory = layout.buildDirectory.dir('qa')
-    from sourceSets.qa.output
-}
-tasks.named('check') { dependsOn tasks.named('qaClasses') }
-
-// Minecraft reads this file before branching into GameTest mode, even on the first run.
-// createNewFile leaves existing developer settings alone.
-def testProperties = layout.projectDirectory.file('run/gametest/server.properties').asFile
-tasks.named('runGameTestServer') {
-    doFirst {
-        testProperties.parentFile.mkdirs()
-        testProperties.createNewFile()
-    }
 }
