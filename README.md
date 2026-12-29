@@ -1,9 +1,8 @@
 # YES AI WAS USED
 
-# vanillablocksplus-neoforge
-Neoforge port of https://github.com/Fellteros/vanillablocksplus
-
 ## Vanilla+ Blocks 2.1.0-fixed.1
+
+Neoforge port of https://github.com/Fellteros/vanillablocksplus
 
 [Download the mod JAR](https://github.com/wtfmekk/vanillablocksplus-neoforge/releases/download/v2.1.0-fixed.1/vanillablocksplus-neoforge-1.21.1-2.1.0-fixed.1.jar) · [Release notes](https://github.com/wtfmekk/vanillablocksplus-neoforge/releases/tag/v2.1.0-fixed.1) · [Browse the source](source/) · [Source ZIP](VanillaBlocksPlus-NeoForge-1.21.1-2.1.0-fixed.1-sources.zip)
 
