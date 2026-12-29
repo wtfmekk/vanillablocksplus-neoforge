@@ -1,0 +1,8 @@
+# Preserve the verified release bytes, including the original mixed JSON line endings.
+src/main/resources/** -text
+src/qa/resources/**/*.nbt binary
+gradle/wrapper/gradle-wrapper.jar binary
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.java text eol=lf
+*.gradle text eol=lf

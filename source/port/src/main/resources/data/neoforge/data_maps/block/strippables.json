@@ -1,0 +1,571 @@
+{
+  "values": {
+    "vanillablocksplus:acacia_log_button": {
+      "stripped_block": "vanillablocksplus:str_acacia_log_button"
+    },
+    "vanillablocksplus:acacia_log_door": {
+      "stripped_block": "vanillablocksplus:str_acacia_log_door"
+    },
+    "vanillablocksplus:acacia_log_fence": {
+      "stripped_block": "vanillablocksplus:str_acacia_log_fence"
+    },
+    "vanillablocksplus:acacia_log_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_acacia_log_fence_gate"
+    },
+    "vanillablocksplus:acacia_log_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_acacia_log_pressure_plate"
+    },
+    "vanillablocksplus:acacia_log_slab": {
+      "stripped_block": "vanillablocksplus:str_acacia_log_slab"
+    },
+    "vanillablocksplus:acacia_log_stairs": {
+      "stripped_block": "vanillablocksplus:str_acacia_log_stairs"
+    },
+    "vanillablocksplus:acacia_log_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_acacia_log_trapdoor"
+    },
+    "vanillablocksplus:acacia_log_wall": {
+      "stripped_block": "vanillablocksplus:str_acacia_log_wall"
+    },
+    "vanillablocksplus:acacia_wood_button": {
+      "stripped_block": "vanillablocksplus:str_acacia_wood_button"
+    },
+    "vanillablocksplus:acacia_wood_door": {
+      "stripped_block": "vanillablocksplus:str_acacia_wood_door"
+    },
+    "vanillablocksplus:acacia_wood_fence": {
+      "stripped_block": "vanillablocksplus:str_acacia_wood_fence"
+    },
+    "vanillablocksplus:acacia_wood_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_acacia_wood_fence_gate"
+    },
+    "vanillablocksplus:acacia_wood_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_acacia_wood_pressure_plate"
+    },
+    "vanillablocksplus:acacia_wood_slab": {
+      "stripped_block": "vanillablocksplus:str_acacia_wood_slab"
+    },
+    "vanillablocksplus:acacia_wood_stairs": {
+      "stripped_block": "vanillablocksplus:str_acacia_wood_stairs"
+    },
+    "vanillablocksplus:acacia_wood_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_acacia_wood_trapdoor"
+    },
+    "vanillablocksplus:acacia_wood_wall": {
+      "stripped_block": "vanillablocksplus:str_acacia_wood_wall"
+    },
+    "vanillablocksplus:bamboo_block_button": {
+      "stripped_block": "vanillablocksplus:str_bamboo_block_button"
+    },
+    "vanillablocksplus:bamboo_block_door": {
+      "stripped_block": "vanillablocksplus:str_bamboo_block_door"
+    },
+    "vanillablocksplus:bamboo_block_fence": {
+      "stripped_block": "vanillablocksplus:str_bamboo_block_fence"
+    },
+    "vanillablocksplus:bamboo_block_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_bamboo_block_fence_gate"
+    },
+    "vanillablocksplus:bamboo_block_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_bamboo_block_pressure_plate"
+    },
+    "vanillablocksplus:bamboo_block_slab": {
+      "stripped_block": "vanillablocksplus:str_bamboo_block_slab"
+    },
+    "vanillablocksplus:bamboo_block_stairs": {
+      "stripped_block": "vanillablocksplus:str_bamboo_block_stairs"
+    },
+    "vanillablocksplus:bamboo_block_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_bamboo_block_trapdoor"
+    },
+    "vanillablocksplus:bamboo_block_wall": {
+      "stripped_block": "vanillablocksplus:str_bamboo_block_wall"
+    },
+    "vanillablocksplus:birch_log_button": {
+      "stripped_block": "vanillablocksplus:str_birch_log_button"
+    },
+    "vanillablocksplus:birch_log_door": {
+      "stripped_block": "vanillablocksplus:str_birch_log_door"
+    },
+    "vanillablocksplus:birch_log_fence": {
+      "stripped_block": "vanillablocksplus:str_birch_log_fence"
+    },
+    "vanillablocksplus:birch_log_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_birch_log_fence_gate"
+    },
+    "vanillablocksplus:birch_log_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_birch_log_pressure_plate"
+    },
+    "vanillablocksplus:birch_log_slab": {
+      "stripped_block": "vanillablocksplus:str_birch_log_slab"
+    },
+    "vanillablocksplus:birch_log_stairs": {
+      "stripped_block": "vanillablocksplus:str_birch_log_stairs"
+    },
+    "vanillablocksplus:birch_log_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_birch_log_trapdoor"
+    },
+    "vanillablocksplus:birch_log_wall": {
+      "stripped_block": "vanillablocksplus:str_birch_log_wall"
+    },
+    "vanillablocksplus:birch_wood_button": {
+      "stripped_block": "vanillablocksplus:str_birch_wood_button"
+    },
+    "vanillablocksplus:birch_wood_door": {
+      "stripped_block": "vanillablocksplus:str_birch_wood_door"
+    },
+    "vanillablocksplus:birch_wood_fence": {
+      "stripped_block": "vanillablocksplus:str_birch_wood_fence"
+    },
+    "vanillablocksplus:birch_wood_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_birch_wood_fence_gate"
+    },
+    "vanillablocksplus:birch_wood_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_birch_wood_pressure_plate"
+    },
+    "vanillablocksplus:birch_wood_slab": {
+      "stripped_block": "vanillablocksplus:str_birch_wood_slab"
+    },
+    "vanillablocksplus:birch_wood_stairs": {
+      "stripped_block": "vanillablocksplus:str_birch_wood_stairs"
+    },
+    "vanillablocksplus:birch_wood_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_birch_wood_trapdoor"
+    },
+    "vanillablocksplus:birch_wood_wall": {
+      "stripped_block": "vanillablocksplus:str_birch_wood_wall"
+    },
+    "vanillablocksplus:cherry_log_button": {
+      "stripped_block": "vanillablocksplus:str_cherry_log_button"
+    },
+    "vanillablocksplus:cherry_log_door": {
+      "stripped_block": "vanillablocksplus:str_cherry_log_door"
+    },
+    "vanillablocksplus:cherry_log_fence": {
+      "stripped_block": "vanillablocksplus:str_cherry_log_fence"
+    },
+    "vanillablocksplus:cherry_log_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_cherry_log_fence_gate"
+    },
+    "vanillablocksplus:cherry_log_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_cherry_log_pressure_plate"
+    },
+    "vanillablocksplus:cherry_log_slab": {
+      "stripped_block": "vanillablocksplus:str_cherry_log_slab"
+    },
+    "vanillablocksplus:cherry_log_stairs": {
+      "stripped_block": "vanillablocksplus:str_cherry_log_stairs"
+    },
+    "vanillablocksplus:cherry_log_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_cherry_log_trapdoor"
+    },
+    "vanillablocksplus:cherry_log_wall": {
+      "stripped_block": "vanillablocksplus:str_cherry_log_wall"
+    },
+    "vanillablocksplus:cherry_wood_button": {
+      "stripped_block": "vanillablocksplus:str_cherry_wood_button"
+    },
+    "vanillablocksplus:cherry_wood_door": {
+      "stripped_block": "vanillablocksplus:str_cherry_wood_door"
+    },
+    "vanillablocksplus:cherry_wood_fence": {
+      "stripped_block": "vanillablocksplus:str_cherry_wood_fence"
+    },
+    "vanillablocksplus:cherry_wood_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_cherry_wood_fence_gate"
+    },
+    "vanillablocksplus:cherry_wood_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_cherry_wood_pressure_plate"
+    },
+    "vanillablocksplus:cherry_wood_slab": {
+      "stripped_block": "vanillablocksplus:str_cherry_wood_slab"
+    },
+    "vanillablocksplus:cherry_wood_stairs": {
+      "stripped_block": "vanillablocksplus:str_cherry_wood_stairs"
+    },
+    "vanillablocksplus:cherry_wood_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_cherry_wood_trapdoor"
+    },
+    "vanillablocksplus:cherry_wood_wall": {
+      "stripped_block": "vanillablocksplus:str_cherry_wood_wall"
+    },
+    "vanillablocksplus:crimson_hyphae_button": {
+      "stripped_block": "vanillablocksplus:str_crimson_hyphae_button"
+    },
+    "vanillablocksplus:crimson_hyphae_door": {
+      "stripped_block": "vanillablocksplus:str_crimson_hyphae_door"
+    },
+    "vanillablocksplus:crimson_hyphae_fence": {
+      "stripped_block": "vanillablocksplus:str_crimson_hyphae_fence"
+    },
+    "vanillablocksplus:crimson_hyphae_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_crimson_hyphae_fence_gate"
+    },
+    "vanillablocksplus:crimson_hyphae_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_crimson_hyphae_pressure_plate"
+    },
+    "vanillablocksplus:crimson_hyphae_slab": {
+      "stripped_block": "vanillablocksplus:str_crimson_hyphae_slab"
+    },
+    "vanillablocksplus:crimson_hyphae_stairs": {
+      "stripped_block": "vanillablocksplus:str_crimson_hyphae_stairs"
+    },
+    "vanillablocksplus:crimson_hyphae_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_crimson_hyphae_trapdoor"
+    },
+    "vanillablocksplus:crimson_hyphae_wall": {
+      "stripped_block": "vanillablocksplus:str_crimson_hyphae_wall"
+    },
+    "vanillablocksplus:crimson_stem_button": {
+      "stripped_block": "vanillablocksplus:str_crimson_stem_button"
+    },
+    "vanillablocksplus:crimson_stem_door": {
+      "stripped_block": "vanillablocksplus:str_crimson_stem_door"
+    },
+    "vanillablocksplus:crimson_stem_fence": {
+      "stripped_block": "vanillablocksplus:str_crimson_stem_fence"
+    },
+    "vanillablocksplus:crimson_stem_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_crimson_stem_fence_gate"
+    },
+    "vanillablocksplus:crimson_stem_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_crimson_stem_pressure_plate"
+    },
+    "vanillablocksplus:crimson_stem_slab": {
+      "stripped_block": "vanillablocksplus:str_crimson_stem_slab"
+    },
+    "vanillablocksplus:crimson_stem_stairs": {
+      "stripped_block": "vanillablocksplus:str_crimson_stem_stairs"
+    },
+    "vanillablocksplus:crimson_stem_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_crimson_stem_trapdoor"
+    },
+    "vanillablocksplus:crimson_stem_wall": {
+      "stripped_block": "vanillablocksplus:str_crimson_stem_wall"
+    },
+    "vanillablocksplus:dark_oak_log_button": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_log_button"
+    },
+    "vanillablocksplus:dark_oak_log_door": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_log_door"
+    },
+    "vanillablocksplus:dark_oak_log_fence": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_log_fence"
+    },
+    "vanillablocksplus:dark_oak_log_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_log_fence_gate"
+    },
+    "vanillablocksplus:dark_oak_log_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_log_pressure_plate"
+    },
+    "vanillablocksplus:dark_oak_log_slab": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_log_slab"
+    },
+    "vanillablocksplus:dark_oak_log_stairs": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_log_stairs"
+    },
+    "vanillablocksplus:dark_oak_log_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_log_trapdoor"
+    },
+    "vanillablocksplus:dark_oak_log_wall": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_log_wall"
+    },
+    "vanillablocksplus:dark_oak_wood_button": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_wood_button"
+    },
+    "vanillablocksplus:dark_oak_wood_door": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_wood_door"
+    },
+    "vanillablocksplus:dark_oak_wood_fence": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_wood_fence"
+    },
+    "vanillablocksplus:dark_oak_wood_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_wood_fence_gate"
+    },
+    "vanillablocksplus:dark_oak_wood_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_wood_pressure_plate"
+    },
+    "vanillablocksplus:dark_oak_wood_slab": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_wood_slab"
+    },
+    "vanillablocksplus:dark_oak_wood_stairs": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_wood_stairs"
+    },
+    "vanillablocksplus:dark_oak_wood_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_wood_trapdoor"
+    },
+    "vanillablocksplus:dark_oak_wood_wall": {
+      "stripped_block": "vanillablocksplus:str_dark_oak_wood_wall"
+    },
+    "vanillablocksplus:jungle_log_button": {
+      "stripped_block": "vanillablocksplus:str_jungle_log_button"
+    },
+    "vanillablocksplus:jungle_log_door": {
+      "stripped_block": "vanillablocksplus:str_jungle_log_door"
+    },
+    "vanillablocksplus:jungle_log_fence": {
+      "stripped_block": "vanillablocksplus:str_jungle_log_fence"
+    },
+    "vanillablocksplus:jungle_log_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_jungle_log_fence_gate"
+    },
+    "vanillablocksplus:jungle_log_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_jungle_log_pressure_plate"
+    },
+    "vanillablocksplus:jungle_log_slab": {
+      "stripped_block": "vanillablocksplus:str_jungle_log_slab"
+    },
+    "vanillablocksplus:jungle_log_stairs": {
+      "stripped_block": "vanillablocksplus:str_jungle_log_stairs"
+    },
+    "vanillablocksplus:jungle_log_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_jungle_log_trapdoor"
+    },
+    "vanillablocksplus:jungle_log_wall": {
+      "stripped_block": "vanillablocksplus:str_jungle_log_wall"
+    },
+    "vanillablocksplus:jungle_wood_button": {
+      "stripped_block": "vanillablocksplus:str_jungle_wood_button"
+    },
+    "vanillablocksplus:jungle_wood_door": {
+      "stripped_block": "vanillablocksplus:str_jungle_wood_door"
+    },
+    "vanillablocksplus:jungle_wood_fence": {
+      "stripped_block": "vanillablocksplus:str_jungle_wood_fence"
+    },
+    "vanillablocksplus:jungle_wood_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_jungle_wood_fence_gate"
+    },
+    "vanillablocksplus:jungle_wood_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_jungle_wood_pressure_plate"
+    },
+    "vanillablocksplus:jungle_wood_slab": {
+      "stripped_block": "vanillablocksplus:str_jungle_wood_slab"
+    },
+    "vanillablocksplus:jungle_wood_stairs": {
+      "stripped_block": "vanillablocksplus:str_jungle_wood_stairs"
+    },
+    "vanillablocksplus:jungle_wood_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_jungle_wood_trapdoor"
+    },
+    "vanillablocksplus:jungle_wood_wall": {
+      "stripped_block": "vanillablocksplus:str_jungle_wood_wall"
+    },
+    "vanillablocksplus:mangrove_log_button": {
+      "stripped_block": "vanillablocksplus:str_mangrove_log_button"
+    },
+    "vanillablocksplus:mangrove_log_door": {
+      "stripped_block": "vanillablocksplus:str_mangrove_log_door"
+    },
+    "vanillablocksplus:mangrove_log_fence": {
+      "stripped_block": "vanillablocksplus:str_mangrove_log_fence"
+    },
+    "vanillablocksplus:mangrove_log_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_mangrove_log_fence_gate"
+    },
+    "vanillablocksplus:mangrove_log_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_mangrove_log_pressure_plate"
+    },
+    "vanillablocksplus:mangrove_log_slab": {
+      "stripped_block": "vanillablocksplus:str_mangrove_log_slab"
+    },
+    "vanillablocksplus:mangrove_log_stairs": {
+      "stripped_block": "vanillablocksplus:str_mangrove_log_stairs"
+    },
+    "vanillablocksplus:mangrove_log_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_mangrove_log_trapdoor"
+    },
+    "vanillablocksplus:mangrove_log_wall": {
+      "stripped_block": "vanillablocksplus:str_mangrove_log_wall"
+    },
+    "vanillablocksplus:mangrove_wood_button": {
+      "stripped_block": "vanillablocksplus:str_mangrove_wood_button"
+    },
+    "vanillablocksplus:mangrove_wood_door": {
+      "stripped_block": "vanillablocksplus:str_mangrove_wood_door"
+    },
+    "vanillablocksplus:mangrove_wood_fence": {
+      "stripped_block": "vanillablocksplus:str_mangrove_wood_fence"
+    },
+    "vanillablocksplus:mangrove_wood_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_mangrove_wood_fence_gate"
+    },
+    "vanillablocksplus:mangrove_wood_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_mangrove_wood_pressure_plate"
+    },
+    "vanillablocksplus:mangrove_wood_slab": {
+      "stripped_block": "vanillablocksplus:str_mangrove_wood_slab"
+    },
+    "vanillablocksplus:mangrove_wood_stairs": {
+      "stripped_block": "vanillablocksplus:str_mangrove_wood_stairs"
+    },
+    "vanillablocksplus:mangrove_wood_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_mangrove_wood_trapdoor"
+    },
+    "vanillablocksplus:mangrove_wood_wall": {
+      "stripped_block": "vanillablocksplus:str_mangrove_wood_wall"
+    },
+    "vanillablocksplus:oak_log_button": {
+      "stripped_block": "vanillablocksplus:str_oak_log_button"
+    },
+    "vanillablocksplus:oak_log_door": {
+      "stripped_block": "vanillablocksplus:str_oak_log_door"
+    },
+    "vanillablocksplus:oak_log_fence": {
+      "stripped_block": "vanillablocksplus:str_oak_log_fence"
+    },
+    "vanillablocksplus:oak_log_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_oak_log_fence_gate"
+    },
+    "vanillablocksplus:oak_log_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_oak_log_pressure_plate"
+    },
+    "vanillablocksplus:oak_log_slab": {
+      "stripped_block": "vanillablocksplus:str_oak_log_slab"
+    },
+    "vanillablocksplus:oak_log_stairs": {
+      "stripped_block": "vanillablocksplus:str_oak_log_stairs"
+    },
+    "vanillablocksplus:oak_log_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_oak_log_trapdoor"
+    },
+    "vanillablocksplus:oak_log_wall": {
+      "stripped_block": "vanillablocksplus:str_oak_log_wall"
+    },
+    "vanillablocksplus:oak_wood_button": {
+      "stripped_block": "vanillablocksplus:str_oak_wood_button"
+    },
+    "vanillablocksplus:oak_wood_door": {
+      "stripped_block": "vanillablocksplus:str_oak_wood_door"
+    },
+    "vanillablocksplus:oak_wood_fence": {
+      "stripped_block": "vanillablocksplus:str_oak_wood_fence"
+    },
+    "vanillablocksplus:oak_wood_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_oak_wood_fence_gate"
+    },
+    "vanillablocksplus:oak_wood_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_oak_wood_pressure_plate"
+    },
+    "vanillablocksplus:oak_wood_slab": {
+      "stripped_block": "vanillablocksplus:str_oak_wood_slab"
+    },
+    "vanillablocksplus:oak_wood_stairs": {
+      "stripped_block": "vanillablocksplus:str_oak_wood_stairs"
+    },
+    "vanillablocksplus:oak_wood_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_oak_wood_trapdoor"
+    },
+    "vanillablocksplus:oak_wood_wall": {
+      "stripped_block": "vanillablocksplus:str_oak_wood_wall"
+    },
+    "vanillablocksplus:spruce_log_button": {
+      "stripped_block": "vanillablocksplus:str_spruce_log_button"
+    },
+    "vanillablocksplus:spruce_log_door": {
+      "stripped_block": "vanillablocksplus:str_spruce_log_door"
+    },
+    "vanillablocksplus:spruce_log_fence": {
+      "stripped_block": "vanillablocksplus:str_spruce_log_fence"
+    },
+    "vanillablocksplus:spruce_log_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_spruce_log_fence_gate"
+    },
+    "vanillablocksplus:spruce_log_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_spruce_log_pressure_plate"
+    },
+    "vanillablocksplus:spruce_log_slab": {
+      "stripped_block": "vanillablocksplus:str_spruce_log_slab"
+    },
+    "vanillablocksplus:spruce_log_stairs": {
+      "stripped_block": "vanillablocksplus:str_spruce_log_stairs"
+    },
+    "vanillablocksplus:spruce_log_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_spruce_log_trapdoor"
+    },
+    "vanillablocksplus:spruce_log_wall": {
+      "stripped_block": "vanillablocksplus:str_spruce_log_wall"
+    },
+    "vanillablocksplus:spruce_wood_button": {
+      "stripped_block": "vanillablocksplus:str_spruce_wood_button"
+    },
+    "vanillablocksplus:spruce_wood_door": {
+      "stripped_block": "vanillablocksplus:str_spruce_wood_door"
+    },
+    "vanillablocksplus:spruce_wood_fence": {
+      "stripped_block": "vanillablocksplus:str_spruce_wood_fence"
+    },
+    "vanillablocksplus:spruce_wood_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_spruce_wood_fence_gate"
+    },
+    "vanillablocksplus:spruce_wood_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_spruce_wood_pressure_plate"
+    },
+    "vanillablocksplus:spruce_wood_slab": {
+      "stripped_block": "vanillablocksplus:str_spruce_wood_slab"
+    },
+    "vanillablocksplus:spruce_wood_stairs": {
+      "stripped_block": "vanillablocksplus:str_spruce_wood_stairs"
+    },
+    "vanillablocksplus:spruce_wood_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_spruce_wood_trapdoor"
+    },
+    "vanillablocksplus:spruce_wood_wall": {
+      "stripped_block": "vanillablocksplus:str_spruce_wood_wall"
+    },
+    "vanillablocksplus:warped_hyphae_button": {
+      "stripped_block": "vanillablocksplus:str_warped_hyphae_button"
+    },
+    "vanillablocksplus:warped_hyphae_door": {
+      "stripped_block": "vanillablocksplus:str_warped_hyphae_door"
+    },
+    "vanillablocksplus:warped_hyphae_fence": {
+      "stripped_block": "vanillablocksplus:str_warped_hyphae_fence"
+    },
+    "vanillablocksplus:warped_hyphae_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_warped_hyphae_fence_gate"
+    },
+    "vanillablocksplus:warped_hyphae_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_warped_hyphae_pressure_plate"
+    },
+    "vanillablocksplus:warped_hyphae_slab": {
+      "stripped_block": "vanillablocksplus:str_warped_hyphae_slab"
+    },
+    "vanillablocksplus:warped_hyphae_stairs": {
+      "stripped_block": "vanillablocksplus:str_warped_hyphae_stairs"
+    },
+    "vanillablocksplus:warped_hyphae_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_warped_hyphae_trapdoor"
+    },
+    "vanillablocksplus:warped_hyphae_wall": {
+      "stripped_block": "vanillablocksplus:str_warped_hyphae_wall"
+    },
+    "vanillablocksplus:warped_stem_button": {
+      "stripped_block": "vanillablocksplus:str_warped_stem_button"
+    },
+    "vanillablocksplus:warped_stem_door": {
+      "stripped_block": "vanillablocksplus:str_warped_stem_door"
+    },
+    "vanillablocksplus:warped_stem_fence": {
+      "stripped_block": "vanillablocksplus:str_warped_stem_fence"
+    },
+    "vanillablocksplus:warped_stem_fence_gate": {
+      "stripped_block": "vanillablocksplus:str_warped_stem_fence_gate"
+    },
+    "vanillablocksplus:warped_stem_pressure_plate": {
+      "stripped_block": "vanillablocksplus:str_warped_stem_pressure_plate"
+    },
+    "vanillablocksplus:warped_stem_slab": {
+      "stripped_block": "vanillablocksplus:str_warped_stem_slab"
+    },
+    "vanillablocksplus:warped_stem_stairs": {
+      "stripped_block": "vanillablocksplus:str_warped_stem_stairs"
+    },
+    "vanillablocksplus:warped_stem_trapdoor": {
+      "stripped_block": "vanillablocksplus:str_warped_stem_trapdoor"
+    },
+    "vanillablocksplus:warped_stem_wall": {
+      "stripped_block": "vanillablocksplus:str_warped_stem_wall"
+    }
+  }
+}

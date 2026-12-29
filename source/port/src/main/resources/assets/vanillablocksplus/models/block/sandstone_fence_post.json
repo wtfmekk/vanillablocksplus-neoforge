@@ -1,0 +1,8 @@
+{
+  "parent": "vanillablocksplus:blockmodels/fence_stb_post",
+  "textures": {
+    "bottom": "minecraft:block/sandstone_bottom",
+    "side": "minecraft:block/sandstone",
+    "top": "minecraft:block/sandstone_top"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "vanillablocksplus:white_glazed_terracotta_stairs_from_smelting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_white_terracotta_stairs": {
+      "conditions": {
+        "items": [
+          {
+            "items": "vanillablocksplus:white_terracotta_stairs"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_white_terracotta_stairs"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "vanillablocksplus:white_glazed_terracotta_stairs_from_smelting"
+    ]
+  }
+}

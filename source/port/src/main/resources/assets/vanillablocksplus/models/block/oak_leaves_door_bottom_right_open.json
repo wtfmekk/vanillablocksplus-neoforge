@@ -1,0 +1,8 @@
+{
+  "parent": "vanillablocksplus:blockmodels/door_stb_bottom_right_open",
+  "textures": {
+    "bottom": "vanillablocksplus:block/oak_leaves_door_bottom",
+    "side": "vanillablocksplus:block/oak_leaves_door_bottom",
+    "top": "vanillablocksplus:block/oak_leaves_door_bottom"
+  }
+}

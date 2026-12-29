@@ -1,0 +1,74 @@
+{
+  "bytecode": {
+    "block_fields_and_constructor_sequences": 2810,
+    "client_references": {
+      "cutout": 171,
+      "foliage": 63,
+      "grass": 9,
+      "item": 71,
+      "translucent": 189
+    },
+    "creative_fields": {
+      "building_blocks": 11,
+      "ingredients": 9,
+      "vbp": 2796
+    },
+    "limits": "Static order, calls, literals and field references. Excludes lambda bodies, predicate implementations and gameplay bytecode.",
+    "mapping_calls": {
+      "flammability": 176,
+      "fuel": 9,
+      "oxidation": 96,
+      "stripping": 189,
+      "waxing": 128
+    },
+    "sha256": {
+      "blocks": "d8e30d289f7edb8d1c6f248ceb5e6ad70f52449ff40769873773edd2b6ddb2ea",
+      "items": "54f8c3b85b889d230446c60679570a7e712b0bfe9d76e71c5f3efaefe48befb1"
+    },
+    "standalone_item_fields_and_constructors": 10
+  },
+  "bytes": 11559447,
+  "modrinth_version": "e7oYqb0e",
+  "project": "hL3gOKSc",
+  "published_hashes": {
+    "sha1": "a630d8c13a1b013fd9b16c005a518f2dffadb089",
+    "sha512": "1bb4754fb74713579b660cd0d8960d546cf85960e56cf7c36690091ab82a4e8b8d1710da1bf366bb02cb94f144a71fb5788260d8878f61d3b8c0a8a8137257c8"
+  },
+  "resource_manifest_sha256": "fbadc6bc5be686588d4dc4b6db0b31bebe056d8e3d83145875af701d14443ac9",
+  "resources": {
+    "asset_files": 17866,
+    "changed": [],
+    "data_files": 9404,
+    "identical_bytes": 27251,
+    "inner_classes": [
+      "net/fellter/vanillablocksplus/custom_blocks/glass/GlassStairsBlock$1.class",
+      "net/fellter/vanillablocksplus/util/ModBlockStateModelGenerator$ModBlockTexturePool.class",
+      "net/fellter/vanillablocksplus/util/ModTags$Items.class"
+    ],
+    "metadata": "fabric.mod.json version expanded, mixin refmap added, LICENSE equal after newline normalization",
+    "only_line_endings": [
+      "assets/vanillablocksplus/lang/en_us.json",
+      "assets/vanillablocksplus/models/blockmodels/door_stb_bottom_left.json",
+      "assets/vanillablocksplus/models/blockmodels/door_stb_bottom_left_open.json",
+      "assets/vanillablocksplus/models/blockmodels/door_stb_bottom_right.json",
+      "assets/vanillablocksplus/models/blockmodels/door_stb_bottom_right_open.json",
+      "assets/vanillablocksplus/models/blockmodels/door_stb_top_left.json",
+      "assets/vanillablocksplus/models/blockmodels/door_stb_top_left_open.json",
+      "assets/vanillablocksplus/models/blockmodels/door_stb_top_right.json",
+      "assets/vanillablocksplus/models/blockmodels/door_stb_top_right_open.json",
+      "assets/vanillablocksplus/models/blockmodels/wall_stb_side_short.json",
+      "assets/vanillablocksplus/models/blockmodels/wall_stb_side_tall_short.json",
+      "data/minecraft/recipes/copper_ingot_from_waxed_copper_block.json",
+      "data/minecraft/recipes/iron_bars.json",
+      "data/minecraft/recipes/iron_trapdoor.json",
+      "data/minecraft/recipes/nether_brick_fence.json",
+      "data/minecraft/recipes/red_sandstone_stairs.json",
+      "data/minecraft/recipes/sandstone_stairs.json",
+      "data/vanillablocksplus/tags/blocks/strippable_blocks.json",
+      "data/vanillablocksplus/tags/blocks/stripped_blocks.json"
+    ],
+    "top_level_classes": 101
+  },
+  "sha256": "a8a2850f721e59b7cc909d2c1c44365a6af255af595688dc5af2723cf8f3641b",
+  "url": "https://cdn.modrinth.com/data/hL3gOKSc/versions/e7oYqb0e/vanillablocksplus-2.1.0.jar"
+}

@@ -1,0 +1,292 @@
+{
+  "values": {
+    "vanillablocksplus:chiseled_copper_button": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_chiseled_copper_button"
+    },
+    "vanillablocksplus:chiseled_copper_door": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_chiseled_copper_door"
+    },
+    "vanillablocksplus:chiseled_copper_fence": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_chiseled_copper_fence"
+    },
+    "vanillablocksplus:chiseled_copper_fence_gate": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_chiseled_copper_fence_gate"
+    },
+    "vanillablocksplus:chiseled_copper_pressure_plate": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_chiseled_copper_pressure_plate"
+    },
+    "vanillablocksplus:chiseled_copper_slab": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_chiseled_copper_slab"
+    },
+    "vanillablocksplus:chiseled_copper_stairs": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_chiseled_copper_stairs"
+    },
+    "vanillablocksplus:chiseled_copper_trapdoor": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_chiseled_copper_trapdoor"
+    },
+    "vanillablocksplus:chiseled_copper_wall": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_chiseled_copper_wall"
+    },
+    "vanillablocksplus:copper_button": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_button"
+    },
+    "vanillablocksplus:copper_fence": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_fence"
+    },
+    "vanillablocksplus:copper_fence_gate": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_fence_gate"
+    },
+    "vanillablocksplus:copper_grate_button": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_grate_button"
+    },
+    "vanillablocksplus:copper_grate_door": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_grate_door"
+    },
+    "vanillablocksplus:copper_grate_fence": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_grate_fence"
+    },
+    "vanillablocksplus:copper_grate_fence_gate": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_grate_fence_gate"
+    },
+    "vanillablocksplus:copper_grate_pressure_plate": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_grate_pressure_plate"
+    },
+    "vanillablocksplus:copper_grate_slab": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_grate_slab"
+    },
+    "vanillablocksplus:copper_grate_stairs": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_grate_stairs"
+    },
+    "vanillablocksplus:copper_grate_trapdoor": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_grate_trapdoor"
+    },
+    "vanillablocksplus:copper_grate_wall": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_grate_wall"
+    },
+    "vanillablocksplus:copper_pressure_plate": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_pressure_plate"
+    },
+    "vanillablocksplus:copper_slab": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_slab"
+    },
+    "vanillablocksplus:copper_stairs": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_stairs"
+    },
+    "vanillablocksplus:copper_wall": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_copper_wall"
+    },
+    "vanillablocksplus:cut_copper_button": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_cut_copper_button"
+    },
+    "vanillablocksplus:cut_copper_door": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_cut_copper_door"
+    },
+    "vanillablocksplus:cut_copper_fence": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_cut_copper_fence"
+    },
+    "vanillablocksplus:cut_copper_fence_gate": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_cut_copper_fence_gate"
+    },
+    "vanillablocksplus:cut_copper_pressure_plate": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_cut_copper_pressure_plate"
+    },
+    "vanillablocksplus:cut_copper_trapdoor": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_cut_copper_trapdoor"
+    },
+    "vanillablocksplus:cut_copper_wall": {
+      "next_oxidation_stage": "vanillablocksplus:exposed_cut_copper_wall"
+    },
+    "vanillablocksplus:exposed_chiseled_copper_button": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_chiseled_copper_button"
+    },
+    "vanillablocksplus:exposed_chiseled_copper_door": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_chiseled_copper_door"
+    },
+    "vanillablocksplus:exposed_chiseled_copper_fence": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_chiseled_copper_fence"
+    },
+    "vanillablocksplus:exposed_chiseled_copper_fence_gate": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_chiseled_copper_fence_gate"
+    },
+    "vanillablocksplus:exposed_chiseled_copper_pressure_plate": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_chiseled_copper_pressure_plate"
+    },
+    "vanillablocksplus:exposed_chiseled_copper_slab": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_chiseled_copper_slab"
+    },
+    "vanillablocksplus:exposed_chiseled_copper_stairs": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_chiseled_copper_stairs"
+    },
+    "vanillablocksplus:exposed_chiseled_copper_trapdoor": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_chiseled_copper_trapdoor"
+    },
+    "vanillablocksplus:exposed_chiseled_copper_wall": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_chiseled_copper_wall"
+    },
+    "vanillablocksplus:exposed_copper_button": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_button"
+    },
+    "vanillablocksplus:exposed_copper_fence": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_fence"
+    },
+    "vanillablocksplus:exposed_copper_fence_gate": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_fence_gate"
+    },
+    "vanillablocksplus:exposed_copper_grate_button": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_grate_button"
+    },
+    "vanillablocksplus:exposed_copper_grate_door": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_grate_door"
+    },
+    "vanillablocksplus:exposed_copper_grate_fence": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_grate_fence"
+    },
+    "vanillablocksplus:exposed_copper_grate_fence_gate": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_grate_fence_gate"
+    },
+    "vanillablocksplus:exposed_copper_grate_pressure_plate": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_grate_pressure_plate"
+    },
+    "vanillablocksplus:exposed_copper_grate_slab": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_grate_slab"
+    },
+    "vanillablocksplus:exposed_copper_grate_stairs": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_grate_stairs"
+    },
+    "vanillablocksplus:exposed_copper_grate_trapdoor": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_grate_trapdoor"
+    },
+    "vanillablocksplus:exposed_copper_grate_wall": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_grate_wall"
+    },
+    "vanillablocksplus:exposed_copper_pressure_plate": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_pressure_plate"
+    },
+    "vanillablocksplus:exposed_copper_slab": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_slab"
+    },
+    "vanillablocksplus:exposed_copper_stairs": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_stairs"
+    },
+    "vanillablocksplus:exposed_copper_wall": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_copper_wall"
+    },
+    "vanillablocksplus:exposed_cut_copper_button": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_cut_copper_button"
+    },
+    "vanillablocksplus:exposed_cut_copper_door": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_cut_copper_door"
+    },
+    "vanillablocksplus:exposed_cut_copper_fence": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_cut_copper_fence"
+    },
+    "vanillablocksplus:exposed_cut_copper_fence_gate": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_cut_copper_fence_gate"
+    },
+    "vanillablocksplus:exposed_cut_copper_pressure_plate": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_cut_copper_pressure_plate"
+    },
+    "vanillablocksplus:exposed_cut_copper_trapdoor": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_cut_copper_trapdoor"
+    },
+    "vanillablocksplus:exposed_cut_copper_wall": {
+      "next_oxidation_stage": "vanillablocksplus:weathered_cut_copper_wall"
+    },
+    "vanillablocksplus:weathered_chiseled_copper_button": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_chiseled_copper_button"
+    },
+    "vanillablocksplus:weathered_chiseled_copper_door": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_chiseled_copper_door"
+    },
+    "vanillablocksplus:weathered_chiseled_copper_fence": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_chiseled_copper_fence"
+    },
+    "vanillablocksplus:weathered_chiseled_copper_fence_gate": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_chiseled_copper_fence_gate"
+    },
+    "vanillablocksplus:weathered_chiseled_copper_pressure_plate": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_chiseled_copper_pressure_plate"
+    },
+    "vanillablocksplus:weathered_chiseled_copper_slab": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_chiseled_copper_slab"
+    },
+    "vanillablocksplus:weathered_chiseled_copper_stairs": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_chiseled_copper_stairs"
+    },
+    "vanillablocksplus:weathered_chiseled_copper_trapdoor": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_chiseled_copper_trapdoor"
+    },
+    "vanillablocksplus:weathered_chiseled_copper_wall": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_chiseled_copper_wall"
+    },
+    "vanillablocksplus:weathered_copper_button": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_button"
+    },
+    "vanillablocksplus:weathered_copper_fence": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_fence"
+    },
+    "vanillablocksplus:weathered_copper_fence_gate": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_fence_gate"
+    },
+    "vanillablocksplus:weathered_copper_grate_button": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_grate_button"
+    },
+    "vanillablocksplus:weathered_copper_grate_door": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_grate_door"
+    },
+    "vanillablocksplus:weathered_copper_grate_fence": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_grate_fence"
+    },
+    "vanillablocksplus:weathered_copper_grate_fence_gate": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_grate_fence_gate"
+    },
+    "vanillablocksplus:weathered_copper_grate_pressure_plate": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_grate_pressure_plate"
+    },
+    "vanillablocksplus:weathered_copper_grate_slab": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_grate_slab"
+    },
+    "vanillablocksplus:weathered_copper_grate_stairs": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_grate_stairs"
+    },
+    "vanillablocksplus:weathered_copper_grate_trapdoor": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_grate_trapdoor"
+    },
+    "vanillablocksplus:weathered_copper_grate_wall": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_grate_wall"
+    },
+    "vanillablocksplus:weathered_copper_pressure_plate": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_pressure_plate"
+    },
+    "vanillablocksplus:weathered_copper_slab": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_slab"
+    },
+    "vanillablocksplus:weathered_copper_stairs": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_stairs"
+    },
+    "vanillablocksplus:weathered_copper_wall": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_copper_wall"
+    },
+    "vanillablocksplus:weathered_cut_copper_button": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_cut_copper_button"
+    },
+    "vanillablocksplus:weathered_cut_copper_door": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_cut_copper_door"
+    },
+    "vanillablocksplus:weathered_cut_copper_fence": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_cut_copper_fence"
+    },
+    "vanillablocksplus:weathered_cut_copper_fence_gate": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_cut_copper_fence_gate"
+    },
+    "vanillablocksplus:weathered_cut_copper_pressure_plate": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_cut_copper_pressure_plate"
+    },
+    "vanillablocksplus:weathered_cut_copper_trapdoor": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_cut_copper_trapdoor"
+    },
+    "vanillablocksplus:weathered_cut_copper_wall": {
+      "next_oxidation_stage": "vanillablocksplus:oxidized_cut_copper_wall"
+    }
+  }
+}

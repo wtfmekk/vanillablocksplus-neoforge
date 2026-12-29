@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="CC-BY-NC-4.0"
+
+[[mods]]
+modId="vbpqa"
+version="1.0.0"
+displayName="Vanilla+ Blocks QA"
+description="Isolated local test fixtures for Vanilla+ Blocks."
+
+[[dependencies.vbpqa]]
+modId="vanillablocksplus"
+type="required"
+versionRange="[2.1.0-fixed.1]"
+ordering="AFTER"
+side="BOTH"

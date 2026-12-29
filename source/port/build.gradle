@@ -1,0 +1,95 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.152'
+}
+
+version = mod_version
+group = 'vanillablocksplus'
+base.archivesName = "${mod_id}-neoforge-${minecraft_version}"
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// The QA mod has its own namespace, entry point, resources and archive.
+sourceSets {
+    qa {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+}
+
+neoForge {
+    version = project.neo_version
+    parchment {
+        minecraftVersion = project.minecraft_version
+        mappingsVersion = project.parchment_mappings_version
+    }
+    addModdingDependenciesTo sourceSets.qa
+    mods {
+        vanillablocksplus { sourceSet sourceSets.main }
+        vbpqa { sourceSet sourceSets.qa }
+    }
+    runs {
+        client {
+            client()
+            loadedMods = [mods.vanillablocksplus]
+            gameDirectory = file('run/client')
+        }
+        server {
+            server()
+            loadedMods = [mods.vanillablocksplus]
+            gameDirectory = file('run/server')
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            sourceSet = sourceSets.qa
+            gameDirectory = file('run/gametest')
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'vbpqa'
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+            jvmArguments.addAll '-Xmx5g', '-Xss2m'
+        }
+    }
+}
+
+def metadata = tasks.register('generateModMetadata', ProcessResources) {
+    def keys = ['minecraft_version', 'neo_version', 'mod_id', 'mod_name', 'mod_version', 'mod_license']
+    def values = keys.collectEntries { key -> [(key): project.property(key)] }
+    inputs.properties values
+    expand values
+    from 'src/main/templates'
+    into layout.buildDirectory.dir('generated/sources/modMetadata')
+}
+sourceSets.main.resources.srcDir metadata
+neoForge.ideSyncTask metadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+tasks.named('jar', Jar) {
+    from('LICENSE', 'TEMPLATE_LICENSE.txt', 'NOTICE.md')
+    from('notices') { into 'notices' }
+}
+tasks.register('qaJar', Jar) {
+    group = 'verification'
+    description = 'Packages the separate local QA mod for isolated instance checks.'
+    archiveBaseName = 'vbpqa'
+    destinationDirectory = layout.buildDirectory.dir('qa')
+    from sourceSets.qa.output
+}
+tasks.named('check') { dependsOn tasks.named('qaClasses') }
+
+// Minecraft reads this file before branching into GameTest mode, even on the first run.
+// createNewFile leaves existing developer settings alone.
+def testProperties = layout.projectDirectory.file('run/gametest/server.properties').asFile
+tasks.named('runGameTestServer') {
+    doFirst {
+        testProperties.parentFile.mkdirs()
+        testProperties.createNewFile()
+    }
+}

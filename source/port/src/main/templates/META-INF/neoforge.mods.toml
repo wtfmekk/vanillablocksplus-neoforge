@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/Fellteros/vanillablocksplus"
+logoFile="assets/vanillablocksplus/icon.png"
+authors="Fellter"
+credits="Original Fabric mod by Fellter. Unofficial native NeoForge port. See NOTICE.md for changes and licensing."
+description="Adds stairs, slabs, walls, fences, gates, doors, trapdoors, pressure plates and buttons for vanilla materials."
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[${neo_version},21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="[${minecraft_version}]"
+ordering="NONE"
+side="BOTH"

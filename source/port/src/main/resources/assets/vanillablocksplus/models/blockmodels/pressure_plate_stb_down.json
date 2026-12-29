@@ -1,0 +1,19 @@
+{
+  "parent": "minecraft:block/pressure_plate_down",
+  "textures": {
+    "particle": "#side"
+  },
+  "elements": [
+    {   "from": [ 1, 0, 1 ],
+      "to": [ 15, 0.5, 15 ],
+      "faces": {
+        "down":  { "uv": [ 1,    1, 15, 15 ], "texture": "#bottom", "cullface": "down", "tintindex": 0 },
+        "up":    { "uv": [ 1,    1, 15, 15 ], "texture": "#top", "tintindex": 0 },
+        "north": { "uv": [ 1, 15, 15, 15.5 ], "texture": "#side", "tintindex": 0 },
+        "south": { "uv": [ 1, 15, 15, 15.5 ], "texture": "#side", "tintindex": 0 },
+        "west":  { "uv": [ 1, 15, 15, 15.5 ], "texture": "#side", "tintindex": 0 },
+        "east":  { "uv": [ 1, 15, 15, 15.5 ], "texture": "#side", "tintindex": 0 }
+      }
+    }
+  ]
+}
